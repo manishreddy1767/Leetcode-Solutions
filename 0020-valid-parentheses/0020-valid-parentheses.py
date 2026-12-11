@@ -14,6 +14,6 @@ class Solution(object):
                 elif s[i]==']' and len(st)>0 and st[-1]=='[':
                     st.pop()
                 else:
-                    st.append(s[i])
+                    return False
         return len(st)==0 
                 
