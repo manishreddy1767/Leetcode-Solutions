@@ -1,17 +1,10 @@
 class Solution:
     def isIsomorphic(self, s: str, t: str) -> bool:
-        s_to_t = {}
-        t_to_s = {}
-
-        for a, b in zip(s, t):
-
-            if a in s_to_t and s_to_t[a] != b:
+        dic1,dic2={},{}
+        for s1,t1 in zip(s,t):
+            if (s1 in dic1 and dic1[s1]!=t1) or ( t1 in dic2 and dic2[t1]!=s1):
                 return False
-
-            if b in t_to_s and t_to_s[b] != a:
-                return False
-
-            s_to_t[a] = b
-            t_to_s[b] = a
-
+            dic1[s1]=t1
+            dic2[t1]=s1
         return True
+        
