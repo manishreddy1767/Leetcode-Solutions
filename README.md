@@ -377,6 +377,7 @@
 | [0415-add-strings](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/1137-n-th-tribonacci-number) |
@@ -517,6 +518,7 @@
 | [0338-counting-bits](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0832-flipping-an-image](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -558,11 +560,13 @@
 | ------- |
 | [0100-same-tree](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0100-same-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
