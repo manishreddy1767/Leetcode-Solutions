@@ -30,6 +30,7 @@
 | [0169-majority-element](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
@@ -375,6 +376,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0326-power-of-three) |
@@ -520,6 +522,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0258-add-digits) |
 ## Bit Manipulation
 |  |
@@ -627,6 +630,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [2094-finding-3-digit-even-numbers](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -696,4 +700,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
