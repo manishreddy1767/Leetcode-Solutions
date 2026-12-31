@@ -712,4 +712,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/0204-count-primes) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/manishreddy1767/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
