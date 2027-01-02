@@ -1,12 +1,13 @@
 class Solution:
-    def removeDuplicates(self, nums: List[int]) -> int:
+    def removeDuplicates(self, arr: List[int]) -> int:
+        n = len(arr)
         slow = 0
         fast = 1
-        n = len(nums)
-        while fast<n and slow<n:
-            if nums[slow]==nums[fast]:
+        while slow<n and fast<n:
+            if arr[slow]==arr[fast]:
                 fast+=1
             else:
                 slow+=1
-                nums[slow]=nums[fast]
+                arr[slow]=arr[fast]
         return slow+1
+                
